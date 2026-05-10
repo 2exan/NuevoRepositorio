@@ -1,0 +1,52 @@
+[
+  {
+    "SetID": "21318",
+    "Nom": "Tree House",
+    "Tema": "Ideas",
+    "Any": 2019,
+    "Peces": 3036,
+    "EdatRecomanada": "16+",
+    "Preu": 199.99,
+    "Minifigures": [
+      "Aventurer 1",
+      "Aventurer 2"
+    ],
+    "Caracteristiques": {
+      "Sostenible": "Sí",
+      "Fulles alternatives": "Incloses"
+    }
+  },
+  {
+    "SetID": "75290",
+    "Nom": "Mos Eisley Cantina",
+    "Tema": "Star Wars",
+    "Any": 2020,
+    "Peces": 3187,
+    "EdatRecomanada": "18+",
+    "Preu": 349.99,
+    "Minifigures": [
+      "Luke",
+      "Han Solo",
+      "Greedo",
+      "Chewbacca"
+    ],
+    "Caracteristiques": {
+      "Parts": "37 bosses",
+      "Vehicles": "2"
+    }
+  },
+  {
+    "SetID": "42115",
+    "Nom": "Lamborghini Sián FKP 37",
+    "Tema": "Technic",
+    "Any": 2020,
+    "Peces": 3696,
+    "EdatRecomanada": "18+",
+    "Preu": 449.99,
+    "Minifigures": null,
+    "Caracteristiques": {
+      "Escala": "1:8",
+      "Color": "Verd llima"
+    }
+  }
+]
